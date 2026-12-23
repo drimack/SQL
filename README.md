@@ -1,6 +1,6 @@
 # SQL Language 
 ---
-I will will use this repository to store all my presentations, tips and code related to the SQL language.
+I will use this repository to store all my presentations, tips and code related to the SQL language.
 
 ## 🧩 What's is SQL?
 
